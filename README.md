@@ -43,7 +43,7 @@
 - Tailwind CSS v4（Vite 插件）及项目现有 CSS
 - `solarlunar`：现有历法转换依赖
 - oxfmt：格式化脚本
-- **AI 辅助开发：**开发过程使用 OpenAI Codex 辅助实现与文档整理；这不是产品运行时能力。项目未接入付费模型 API。
+- AI 辅助开发：开发过程使用 OpenAI Codex 辅助实现与文档整理；这不是产品运行时能力。项目未接入付费模型 API。
 
 ## 项目结构
 
